@@ -1,0 +1,33 @@
+{
+  "revision": "r1",
+  "manifestSha256": "236f2f91491655835303ec110aa99e1f6746764ff62fa8be49b0bffeafcdf8af",
+  "windows": {
+    "cases": 64,
+    "skipped": 1,
+    "coveragePercent": 96.13496932515338,
+    "minimumFileCoveragePercent": 88.28125
+  },
+  "linux": {
+    "cases": 64,
+    "skipped": 0,
+    "image": "python:3.11-slim-bookworm",
+    "packagedInterop": {
+      "directions": [
+        "CLI to Skill",
+        "Skill to CLI"
+      ],
+      "checkpointAndHandoff": "verified"
+    }
+  },
+  "packagedInterop": {
+    "environment": "Windows isolated venv and extracted ZIPs",
+    "directions": [
+      "CLI to Skill",
+      "Skill to CLI"
+    ],
+    "checkpointAndHandoff": "verified"
+  },
+  "humanResult": "not_run",
+  "formalDeliveryTransition": "IMPLEMENTADA",
+  "gateEvidence": "gate-implementada.json"
+}

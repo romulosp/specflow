@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "requirementId": "RF-01",
+      "acceptanceId": "CA-01",
+      "taskIds": [
+        "T01",
+        "T03"
+      ],
+      "artifactRefs": [
+        "specs/changes/10037-specflow-memory-engine/spec.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    },
+    {
+      "requirementId": "RF-02",
+      "acceptanceId": "CA-02",
+      "taskIds": [
+        "T02"
+      ],
+      "artifactRefs": [
+        "specs/changes/10037-specflow-memory-engine/spec.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    },
+    {
+      "requirementId": "RF-03",
+      "acceptanceId": "CA-03",
+      "taskIds": [
+        "T01",
+        "T02"
+      ],
+      "artifactRefs": [
+        "specs/changes/10037-specflow-memory-engine/spec.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    },
+    {
+      "requirementId": "RF-04",
+      "acceptanceId": "CA-04",
+      "taskIds": [
+        "T03"
+      ],
+      "artifactRefs": [
+        "specs/changes/10037-specflow-memory-engine/spec.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    },
+    {
+      "requirementId": "RF-05",
+      "acceptanceId": "CA-05",
+      "taskIds": [
+        "T04"
+      ],
+      "artifactRefs": [
+        "specs/changes/10037-specflow-memory-engine/spec.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    }
+  ]
+}

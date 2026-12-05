@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "specflow-cli"
-version = "0.2.4"
+version = "0.3.0"
 description = "Processo Spec Driven proprio: CLI local, gates verificaveis e agente no editor"
 readme = "README.md"
 requires-python = ">=3.11"

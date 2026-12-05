@@ -60,7 +60,7 @@ jobs:
               r = subprocess.run([str(exe), *args], capture_output=True, text=True)
               assert r.returncode == expected, (r.stdout, r.stderr)
               return r.stdout
-          assert run('--version').strip() == '0.2.1'
+          assert run('--version').strip() == '0.3.0'
           run('--help')
           run('init', '.consumer', '--integration', 'copilot', '--integration', 'codex', '--json')
           run('--project', '.consumer', 'doctor', '--json')

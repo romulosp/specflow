@@ -1,5 +1,6 @@
 """Recover a consumer's context with provenance and no persistent indexes."""
 from pathlib import Path
+from .events import project_memory
 import re
 from .. import contracts
 from ..policy import load_policy, POLICY_ID, POLICY_VERSION, POLICY_DIGEST, policy_bytes
@@ -106,6 +107,10 @@ def result(root, change_id, operation="context", requested=None):
         envelope["pending"] = [x for x in ctx["knowledge"] if x["kind"] == "pending"]
         state = reconciled(ctx)
         envelope["observedState"] = state
+        if operation == "context":
+            memory = project_memory(ctx)
+            if memory is not None:
+                envelope["memory"] = memory
         if operation != "context":
             assess(ctx, requested)
             envelope["allowed"] = True

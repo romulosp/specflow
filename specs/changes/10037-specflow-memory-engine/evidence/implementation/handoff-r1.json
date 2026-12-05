@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "id": "handoff-r1",
+  "targetManifest": [
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/proposal.md",
+      "role": "proposal",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "751105b62cc000be39a15a026eaa0a3b502ac70fd353cfaa1cf6e3c211e723c1"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/spec.md",
+      "role": "spec",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "c74f159a3919dff4fefe2268ddb9fee9d6ddd9bb1d74efc289043502ca68ad23"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/DESIGN.md",
+      "role": "design",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "0b9d9c3b753c969afdfa676f0bb6fb5403a23acd9c8fb1dde7efcbfddcadf94c"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/tasks.md",
+      "role": "tasks",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "448c9de91055a93686821b0748620ce4b1e35ea4eed8dba258373c1e8acdd501"
+    },
+    {
+      "path": "framework/src/specflow/__main__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "framework/src/specflow/assets/gate_wrapper.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "4b919063074d5496880e437ee6f5d5d5b43fae7c19d7ad07add3a9b778274c0f"
+    },
+    {
+      "path": "framework/src/specflow/cli.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "47984a158aa5ca9acd2ae0f1d609aa56242508f0bcae4fc0ff472362bfa504ed"
+    },
+    {
+      "path": "framework/src/specflow/configuration.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d2500025b08a150e6007f08da6b9a87af963ac23bf30cb0e4c8ee2d758f1d12f"
+    },
+    {
+      "path": "framework/src/specflow/consumer.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d16a3090c9d4a35e0d32f409f84f077f4aebfeb86986e580b09f562346e07c11"
+    },
+    {
+      "path": "framework/src/specflow/contracts/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "36ceb0dcfd2686e7f55d00ac02a55fe91e5f04c5ae651844fddcd762a1330325"
+    },
+    {
+      "path": "framework/src/specflow/fileops.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "e1f4aca1cf5a95cef7967c911650371edcdec95c5351bfd09f0805b917a0f8f3"
+    },
+    {
+      "path": "framework/src/specflow/harness.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "39320027252b8b47deac93de680aad5ddbf382fdfb7cf694503e1d58e380a26d"
+    },
+    {
+      "path": "framework/src/specflow/materialization.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "4a5c30d206b2fdf468c5377fe5cedc272d7a8137334a2341f1de72332085889e"
+    },
+    {
+      "path": "framework/src/specflow/memory/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "ea994de28d8718a15a7b5618b23ff39ee15a70ce0e15f6bd724e3d21ae51424d"
+    },
+    {
+      "path": "framework/src/specflow/memory/events.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "ad2ddc98a50f99d86d74cb9f66ee4c54db7f09abc6aaebf532a4b3168cf9b8a7"
+    },
+    {
+      "path": "framework/src/specflow/policy.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "5c8d062a5523bd8f83ad5bd224ec4e82c21c52272f8d84884ff84f9f522386b9"
+    },
+    {
+      "path": "framework/src/specflow/security.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "24b938ccd22cc2e1b8639d7a850c1f449941b61bf0c1e24951aebafcaa92cdc7"
+    },
+    {
+      "path": "framework/src/specflow/storage.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "3757e348185d30c47d71b616aee236574d1dad46b28ec74dc367d96033d72c13"
+    },
+    {
+      "path": "framework/src/specflow/validation/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "dd60f9abd4e2163ae9a35b62c22da6d8f71305b71189bd26df8848e0f5126be9"
+    },
+    {
+      "path": "framework/src/specflow/workflow/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "3f09baedbaad0a3635f010c929a531139623e2a35712741e03ac6be921fb298a"
+    },
+    {
+      "path": "framework/tests/support.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d9a1bebf7ce80d684b2b1b7d1aeca747bd7fd96a69a9aeb5b3176eed4e1de850"
+    },
+    {
+      "path": "framework/tests/test_artifact_paths.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "7a11a9b1849bcb74f42de75e641076669cdd3c2a798c769a2c931012edc3df04"
+    },
+    {
+      "path": "framework/tests/test_cli.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "0cdbb7842225328adac83ffdcf7eef7a20a635ee49372dd581d1076cfbcb5238"
+    },
+    {
+      "path": "framework/tests/test_consumer.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "071efe66c4fdab6e8cb08c937e1c87daaa3c5fefac5592ee86c5759556cca584"
+    },
+    {
+      "path": "framework/tests/test_core.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "74b5199440a8f7b494c1072ef97b7497cd12eb0a2ce2a9fc5623db5cf406cab2"
+    },
+    {
+      "path": "framework/tests/test_materialization.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d5cf82328ed5f6f7c3b11bbb67a61b288ff7bb4c276a2bd332b11a04d528ddd2"
+    },
+    {
+      "path": "framework/tests/test_memory_events.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "c9f69c9f20ea1fa8353ae6c6fc2a238e1eb9bc9b66c5b7de43bd2d14e3016cf4"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/delivery/windows/specflow_cli-0.2.4-py3-none-any.whl",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "4760145248ffaf645e4b94de20ede09925f11abc2f456881f8083f62df58b014"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/delivery/windows/specflow_cli-0.2.4.tar.gz",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "2b9c898b681c4128370f4094f155850cde2b23926a64fd16223dbff3fa84cdb6"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/quickstart.md",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "35a7848b56f38028ff00b085b4ef9d07b926b9c511dabd1a137998c8d5516c05"
+    },
+    {
+      "path": "framework/src/specflow/__init__.py",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "8c6d0b00a49946cfbdfa5cd45830bf18c34fb14ccc3032ff20ff22ba342d4834"
+    }
+  ],
+  "artifactManifest": [
+    {
+      "path": "framework/src/specflow/__main__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "framework/src/specflow/assets/gate_wrapper.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "4b919063074d5496880e437ee6f5d5d5b43fae7c19d7ad07add3a9b778274c0f"
+    },
+    {
+      "path": "framework/src/specflow/cli.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "47984a158aa5ca9acd2ae0f1d609aa56242508f0bcae4fc0ff472362bfa504ed"
+    },
+    {
+      "path": "framework/src/specflow/configuration.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d2500025b08a150e6007f08da6b9a87af963ac23bf30cb0e4c8ee2d758f1d12f"
+    },
+    {
+      "path": "framework/src/specflow/consumer.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d16a3090c9d4a35e0d32f409f84f077f4aebfeb86986e580b09f562346e07c11"
+    },
+    {
+      "path": "framework/src/specflow/contracts/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "36ceb0dcfd2686e7f55d00ac02a55fe91e5f04c5ae651844fddcd762a1330325"
+    },
+    {
+      "path": "framework/src/specflow/fileops.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "e1f4aca1cf5a95cef7967c911650371edcdec95c5351bfd09f0805b917a0f8f3"
+    },
+    {
+      "path": "framework/src/specflow/harness.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "39320027252b8b47deac93de680aad5ddbf382fdfb7cf694503e1d58e380a26d"
+    },
+    {
+      "path": "framework/src/specflow/materialization.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "4a5c30d206b2fdf468c5377fe5cedc272d7a8137334a2341f1de72332085889e"
+    },
+    {
+      "path": "framework/src/specflow/memory/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "ea994de28d8718a15a7b5618b23ff39ee15a70ce0e15f6bd724e3d21ae51424d"
+    },
+    {
+      "path": "framework/src/specflow/memory/events.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "ad2ddc98a50f99d86d74cb9f66ee4c54db7f09abc6aaebf532a4b3168cf9b8a7"
+    },
+    {
+      "path": "framework/src/specflow/policy.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "5c8d062a5523bd8f83ad5bd224ec4e82c21c52272f8d84884ff84f9f522386b9"
+    },
+    {
+      "path": "framework/src/specflow/security.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "24b938ccd22cc2e1b8639d7a850c1f449941b61bf0c1e24951aebafcaa92cdc7"
+    },
+    {
+      "path": "framework/src/specflow/storage.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "3757e348185d30c47d71b616aee236574d1dad46b28ec74dc367d96033d72c13"
+    },
+    {
+      "path": "framework/src/specflow/validation/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "dd60f9abd4e2163ae9a35b62c22da6d8f71305b71189bd26df8848e0f5126be9"
+    },
+    {
+      "path": "framework/src/specflow/workflow/__init__.py",
+      "role": "source",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "3f09baedbaad0a3635f010c929a531139623e2a35712741e03ac6be921fb298a"
+    },
+    {
+      "path": "framework/tests/support.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d9a1bebf7ce80d684b2b1b7d1aeca747bd7fd96a69a9aeb5b3176eed4e1de850"
+    },
+    {
+      "path": "framework/tests/test_artifact_paths.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "7a11a9b1849bcb74f42de75e641076669cdd3c2a798c769a2c931012edc3df04"
+    },
+    {
+      "path": "framework/tests/test_cli.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "0cdbb7842225328adac83ffdcf7eef7a20a635ee49372dd581d1076cfbcb5238"
+    },
+    {
+      "path": "framework/tests/test_consumer.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "071efe66c4fdab6e8cb08c937e1c87daaa3c5fefac5592ee86c5759556cca584"
+    },
+    {
+      "path": "framework/tests/test_core.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "74b5199440a8f7b494c1072ef97b7497cd12eb0a2ce2a9fc5623db5cf406cab2"
+    },
+    {
+      "path": "framework/tests/test_materialization.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "d5cf82328ed5f6f7c3b11bbb67a61b288ff7bb4c276a2bd332b11a04d528ddd2"
+    },
+    {
+      "path": "framework/tests/test_memory_events.py",
+      "role": "test",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "c9f69c9f20ea1fa8353ae6c6fc2a238e1eb9bc9b66c5b7de43bd2d14e3016cf4"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/delivery/windows/specflow_cli-0.2.4-py3-none-any.whl",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "4760145248ffaf645e4b94de20ede09925f11abc2f456881f8083f62df58b014"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/delivery/windows/specflow_cli-0.2.4.tar.gz",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "2b9c898b681c4128370f4094f155850cde2b23926a64fd16223dbff3fa84cdb6"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/quickstart.md",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "35a7848b56f38028ff00b085b4ef9d07b926b9c511dabd1a137998c8d5516c05"
+    },
+    {
+      "path": "framework/src/specflow/__init__.py",
+      "role": "artifact",
+      "digestProfile": "sha256-bytes-v1",
+      "sha256": "8c6d0b00a49946cfbdfa5cd45830bf18c34fb14ccc3032ff20ff22ba342d4834"
+    }
+  ],
+  "quickstartRef": "specs/changes/10037-specflow-memory-engine/quickstart.md",
+  "scenarioIds": [
+    "M01",
+    "M02",
+    "M03",
+    "M04"
+  ],
+  "outcomes": [
+    "not_run",
+    "not_run",
+    "not_run",
+    "not_run"
+  ],
+  "actor": "",
+  "sourceRef": ""
+}

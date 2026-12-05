@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "review-spec-r1",
+  "targetManifest": [
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/proposal.md",
+      "role": "proposal",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "751105b62cc000be39a15a026eaa0a3b502ac70fd353cfaa1cf6e3c211e723c1"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/spec.md",
+      "role": "spec",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "c74f159a3919dff4fefe2268ddb9fee9d6ddd9bb1d74efc289043502ca68ad23"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/DESIGN.md",
+      "role": "design",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "0b9d9c3b753c969afdfa676f0bb6fb5403a23acd9c8fb1dde7efcbfddcadf94c"
+    },
+    {
+      "path": "specs/changes/10037-specflow-memory-engine/tasks.md",
+      "role": "tasks",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "448c9de91055a93686821b0748620ce4b1e35ea4eed8dba258373c1e8acdd501"
+    }
+  ],
+  "kind": "spec",
+  "reviewer": "Codex",
+  "findings": []
+}

@@ -1,0 +1,7 @@
+{
+  "state": "IMPLEMENTADA",
+  "allowed": true,
+  "revision": "r1",
+  "testHuman": "not_run",
+  "mode": "verified in isolated workspace projection"
+}

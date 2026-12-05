@@ -10,7 +10,7 @@ from .policy import POLICY_ID, POLICY_VERSION, POLICY_DIGEST, policy_bytes, load
 from .memory import read_project
 from .storage import (Fault, require, text, read_json, decode_json, dump, confined, digest, fields, version, portable)
 
-VERSION = "0.2.4"
+VERSION = "0.3.0"
 INTEGRATIONS = {"copilot", "codex"}
 
 
@@ -40,7 +40,7 @@ def _managed(root):
         return None
     record = read_json(path)
     version(record, {"version", "integrations", "files"})
-    require(record["version"] in (VERSION, "0.2.3", "0.2.2"), "UPGRADE_PLAN_REQUIRED", 1)
+    require(record["version"] in (VERSION, "0.2.4", "0.2.3", "0.2.2"), "UPGRADE_PLAN_REQUIRED", 1)
     contracts.strings(record["integrations"])
     require(set(record["integrations"]) <= INTEGRATIONS, "INTEGRATION_INVALID")
     require(isinstance(record["files"], dict), "OWNERSHIP_INVALID")

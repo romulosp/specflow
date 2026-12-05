@@ -1,0 +1,12 @@
+# Roteiro de teste humano — Memory Engine r1
+
+Pré-requisitos: Windows ou Linux, Python 3.11+, um diretório descartável e um sistema de arquivos local com suporte a hard links. Use os pacotes identificados em delivery/windows/SHA256SUMS. O wheel e os ZIPs têm a versão de base e devem ser usados num ambiente separado de instalações existentes.
+
+1. Instale o wheel em um venv com pip install --no-index --no-deps apontando para o arquivo da entrega. Execute python -m specflow init --json <workspace> e python -m specflow nova-change --json --project <workspace> "Retomada". Anote changeId.
+2. Extraia o ZIP da Skill em outra pasta. A partir dela, execute python -m validators.specflow_core.harness context --project <workspace> --change <id>. Compare com python -m specflow contexto --json --project <workspace> --change <id>. A Change deve permanecer RASCUNHO.
+3. No workspace, grave request.json com expectedHead nulo e event contendo id textual único, type "started", recordedAt em ISO 8601, origin {"client":"teste-humano"}, sourceRefs [] e binding com projectId de .specflow/project.json, changeId, revision "r1", path relativo do draft.json e sha256 dos bytes do draft.json. Execute python -m specflow memoria-registrar --json --project <workspace> --change <id> --request request.json. Anote handoffRef. Repita a mesma operação e confirme a sequência 1. Mude o id mantendo expectedHead nulo e espere MEMORY_HEAD_CONFLICT.
+4. Repita em outro workspace, criando a Change pelo bootstrap da Skill (init e nova-change com --objective). Para gravar, use python -m validators.specflow_core.bootstrap memoria-registrar --project <workspace> --change <id> --request request.json a partir da distribuição. Retome pelo CLI e compare o checkpoint com a Skill.
+5. Copie o caminho retornado em handoffRef para Claude Code e depois Qwen Code com terminal bloqueado. Peça identificação da Change, da revisão, do estado e das fontes que ainda precisam ser verificadas. Repita opcionalmente com Codex, Gemini CLI, Copilot, OpenCode, DeepSeek via cliente e ChatGPT via anexo sanitizado.
+6. Em uma cópia descartável, interrompa a leitura normal deixando o último evento truncado. Reexecute o contexto e confirme que informa MEMORY_EVENT_INVALID e conserva o prefixo anterior. Confirme que nenhuma anotação no handoff muda a decisão humana ou o estado formal da Change.
+
+Registre cliente, versão, comando ou ação, artefato, resultado esperado, resultado observado e saída. Resultados humanos pendentes.
