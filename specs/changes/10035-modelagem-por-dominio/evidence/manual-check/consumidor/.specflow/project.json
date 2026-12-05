@@ -1,0 +1,9 @@
+{
+  "changesPath": "specs/changes",
+  "knowledgePath": "specs/knowledge",
+  "policyDigest": "108c383c53415bc3950fbf2d557fb5c8ac287a1c5de80621a6385184419160d0",
+  "policyId": "specflow-local",
+  "policyVersion": "1",
+  "projectId": "consumidor",
+  "schemaVersion": 1
+}

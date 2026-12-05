@@ -48,7 +48,7 @@ def change(value):
     required = {"changeId", "revision", "claimedState", "contractManifest", "implementationManifest",
                 "reviewRefs", "evidenceRefs", "decisionRefs", "traceabilityRef", "coverageRefs",
                 "securityRefs", "phaseExecutionRefs", "handoffRefs"}
-    version(value, required)
+    version(value, required, {"processPolicyRef"})
     ident(value["changeId"])
     require(text(value["revision"]), "REVISION_INVALID")
     enum(value["claimedState"], {*STATES, "REPROVADA", "BLOQUEADA"})
@@ -58,6 +58,8 @@ def change(value):
         if key.endswith("Refs"):
             refs(value[key])
     portable(value["traceabilityRef"])
+    if "processPolicyRef" in value:
+        portable(value["processPolicyRef"])
     return value
 
 

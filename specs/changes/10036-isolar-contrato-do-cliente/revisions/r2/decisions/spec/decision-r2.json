@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "decision-spec-r2",
+  "kind": "spec",
+  "actor": "Rômulo Penha",
+  "occurredAt": "2026-11-21T09:39:29.496517-03:00",
+  "scope": {
+    "projectId": "specflow-investigacao",
+    "changeId": "10036-isolar-contrato-do-cliente",
+    "revision": "r2"
+  },
+  "outcome": "approved",
+  "rationale": "Aceite explícito da revisão documental da CLI SpecFlow 0.2.4 vinculada aos quatro hashes do manifesto r2.",
+  "sourceRef": "specs/changes/10036-isolar-contrato-do-cliente/revisions/r2/decisions/spec/aceite-r2.md",
+  "targetManifest": [
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/revisions/r2/proposal.md",
+      "role": "proposal",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "c07e8a9c82ee125712a02d6fcc1b6d4d8a242a13f475e1c21fac49040758da71"
+    },
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/revisions/r2/spec.md",
+      "role": "spec",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "a19c2bf86fbbe9d3b8705e6b0d4eb641502797e96a5c5c14b4d75ecac4889d14"
+    },
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/revisions/r2/DESIGN.md",
+      "role": "design",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "21931e1064d589a9e90817228ff8de81545837b0900241091f0cfbbae3cacf66"
+    },
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/revisions/r2/tasks.md",
+      "role": "tasks",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "a30522fb2b609ca52d9681294ff1d4d8a3b8914354d6b351c593345707187936"
+    }
+  ]
+}

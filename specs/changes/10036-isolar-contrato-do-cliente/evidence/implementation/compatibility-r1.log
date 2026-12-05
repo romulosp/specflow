@@ -1,0 +1,21 @@
+﻿{
+  "changeId": null,
+  "editorInstructions": null,
+  "exitCode": 0,
+  "filesPrepared": 57,
+  "findings": [],
+  "integrations": [
+    "codex",
+    "copilot"
+  ],
+  "limitations": [
+    "Ignore does not remove previously tracked secrets; no Git or service was executed"
+  ],
+  "localChecksExecuted": [],
+  "operation": "init",
+  "outcome": "prepared",
+  "pending": [],
+  "phaseExecuted": false,
+  "projectId": "specflow-upgrade-00037-37f87bcc-67f8-4616-8faf-106c320ccfd8",
+  "schemaVersion": 1
+}

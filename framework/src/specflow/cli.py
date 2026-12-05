@@ -10,6 +10,7 @@ from .memory import load, result, reconciled
 from .workflow import assess, implementation_target
 from .security import gate_result
 from .storage import Fault, require, read_json, decode_json, dump, confined, version
+from .materialization import materialize
 
 
 class SafeParser(argparse.ArgumentParser):
@@ -66,6 +67,9 @@ def parser():
     commands.add_parser("doctor", help="Conferir arquivos e configuracao sem probes")
     new = commands.add_parser("nova-change", help="Criar rascunho sem aprovacao")
     new.add_argument("objective")
+    materialization = commands.add_parser("materializar-change", help="Publicar registro de revisao verificado")
+    materialization.add_argument("--change", required=True)
+    materialization.add_argument("--request", required=True)
     for name, item in catalog().items():
         command = commands.add_parser(name, aliases=["context"] if name == "contexto" else [], help=item["description"])
         command.add_argument("--change", required=True)
@@ -195,6 +199,8 @@ def main(argv=None):
                     value["outcome"] = "blocked"
             elif operation == "nova-change":
                 value = admin(operation, **new_change(root, args.objective))
+            elif operation == "materializar-change":
+                value = admin(operation, **materialize(root, args.change, args.request))
             elif operation in {"contexto", "check", "evaluate"}:
                 busy(root)
                 value = result(root, args.change, "context" if operation == "contexto" else operation,

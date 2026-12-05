@@ -1,0 +1,23 @@
+﻿{
+  "changeId": null,
+  "editorInstructions": null,
+  "exitCode": 1,
+  "findings": [
+    {
+      "id": "MANAGED_FILE_DIVERGED",
+      "source": null
+    }
+  ],
+  "limitations": [],
+  "localChecksExecuted": [],
+  "operation": "init",
+  "outcome": "blocked",
+  "pending": [
+    {
+      "id": "MANAGED_FILE_DIVERGED"
+    }
+  ],
+  "phaseExecuted": false,
+  "projectId": null,
+  "schemaVersion": 1
+}

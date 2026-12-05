@@ -25,3 +25,14 @@ def load_policy():
             and type(value["securityAllOpenFindingsBlock"]) is bool, "POLICY_INVALID")
     require(digest(raw) == POLICY_DIGEST, "INSTALLED_POLICY_STALE", 1)
     return value
+
+
+def process_record(change):
+    policy = load_policy()
+    return {"schemaVersion": 1, "changeId": change["changeId"], "revision": change["revision"],
+            "targetManifest": change["contractManifest"], "policyId": POLICY_ID,
+            "policyVersion": POLICY_VERSION, "policyDigest": POLICY_DIGEST,
+            "requiredStates": policy["states"], "coverageFloor": policy["coverageFloor"],
+            "coverageTarget": policy["coverageTarget"],
+            "humanApprovalRequired": policy["humanApprovalRequired"],
+            "securityAllOpenFindingsBlock": policy["securityAllOpenFindingsBlock"]}

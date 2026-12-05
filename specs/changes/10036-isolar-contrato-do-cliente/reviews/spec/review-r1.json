@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "review-spec-r1",
+  "kind": "spec",
+  "reviewer": "Codex",
+  "findings": [],
+  "targetManifest": [
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/proposal.md",
+      "role": "proposal",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "f9e9b9a9b843ba1a19f3c34c3deacd7f66e4f996d51272606a177be165d59fea"
+    },
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/spec.md",
+      "role": "spec",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "5130db42f8ec908a8728537c28a65fc4b610cee7bf476514305072b2c045639d"
+    },
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/DESIGN.md",
+      "role": "design",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "3f16ca99afda9de92bf4c70123913ac91d77b92955a4180eba7fdc71ba5152fc"
+    },
+    {
+      "path": "specs/changes/10036-isolar-contrato-do-cliente/tasks.md",
+      "role": "tasks",
+      "digestProfile": "sha256-utf8-lf-v1",
+      "sha256": "e8cb1e61b682fdcdcf335640c899e07fff88c39ef182c05e08b08cf35797ae6a"
+    }
+  ]
+}

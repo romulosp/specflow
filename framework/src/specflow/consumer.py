@@ -10,7 +10,7 @@ from .policy import POLICY_ID, POLICY_VERSION, POLICY_DIGEST, policy_bytes, load
 from .memory import read_project
 from .storage import (Fault, require, text, read_json, decode_json, dump, confined, digest, fields, version, portable)
 
-VERSION = "0.2.1"
+VERSION = "0.2.4"
 INTEGRATIONS = {"copilot", "codex"}
 
 
@@ -40,7 +40,7 @@ def _managed(root):
         return None
     record = read_json(path)
     version(record, {"version", "integrations", "files"})
-    require(record["version"] == VERSION, "UPGRADE_PLAN_REQUIRED", 1)
+    require(record["version"] in (VERSION, "0.2.3", "0.2.2"), "UPGRADE_PLAN_REQUIRED", 1)
     contracts.strings(record["integrations"])
     require(set(record["integrations"]) <= INTEGRATIONS, "INTEGRATION_INVALID")
     require(isinstance(record["files"], dict), "OWNERSHIP_INVALID")
@@ -109,7 +109,11 @@ def initialize(root, integrations=()):
                 managed[ref] = digest(data)
         plan[".specflow/managed-files.json"] = dump({"schemaVersion": 1, "version": VERSION,
                                                     "integrations": selected, "files": managed}).encode("utf-8")
-        tx.apply(plan, mutable={".specflow/managed-files.json", ".gitignore"})
+        upgradeable = {"specs/templates/" + role + "-template.md" for role in ("proposal", "spec", "design", "tasks")}
+        upgradeable.update({".agents/skills/specflow-especificar/SKILL.md",
+                            ".github/prompts/specflow-especificar.prompt.md", "docs/comandos/comandos.json"})
+        upgrade_refs = upgradeable.intersection(plan, previous["files"]) if previous else set()
+        tx.apply(plan, mutable={".specflow/managed-files.json", ".gitignore", *upgrade_refs})
         return {"projectId": project_id, "integrations": selected, "filesPrepared": len(plan),
                 "limitations": ["Ignore does not remove previously tracked secrets; no Git or service was executed"]}
 
@@ -155,10 +159,10 @@ def new_change(root, objective):
         for role, name in names.items():
             ref = base + "/" + name
             refs[role] = ref
-            content = ("# " + role + " — " + ident + "\n\nRASCUNHO. Nenhuma aprovacao ou execucao registrada.\n\nObjetivo autoral:\n\n"
-                       + objective + "\n\nCompletar requisitos, riscos e aceites antes de revisar a SPEC.\n")
-            if role in {"spec", "design", "tasks"}:
-                content += "\n" + templates["specs/templates/" + role + "-template.md"]
+            template_ref = "specs/templates/" + role + "-template.md"
+            content = templates.get(template_ref, "# " + role + "\n")
+            if role == "proposal":
+                content = content.replace("## Objetivo do produto\n", "## Objetivo do produto\n\n" + objective + "\n", 1)
             plan[ref] = content.encode("utf-8")
         draft = {"schemaVersion": 1, "changeId": ident, "revision": "r1", "objective": objective, "documentRefs": refs}
         contracts.draft(draft)

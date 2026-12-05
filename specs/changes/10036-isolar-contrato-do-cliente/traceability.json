@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "requirementId": "RF-01",
+      "acceptanceId": "CA-01",
+      "taskIds": [
+        "T1"
+      ],
+      "artifactRefs": [
+        "specs/changes/10036-isolar-contrato-do-cliente/spec.md",
+        "specs/changes/10036-isolar-contrato-do-cliente/tasks.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    },
+    {
+      "requirementId": "RF-02",
+      "acceptanceId": "CA-02",
+      "taskIds": [
+        "T2"
+      ],
+      "artifactRefs": [
+        "specs/changes/10036-isolar-contrato-do-cliente/spec.md",
+        "specs/changes/10036-isolar-contrato-do-cliente/tasks.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    },
+    {
+      "requirementId": "RF-03",
+      "acceptanceId": "CA-03",
+      "taskIds": [
+        "T3"
+      ],
+      "artifactRefs": [
+        "specs/changes/10036-isolar-contrato-do-cliente/spec.md",
+        "specs/changes/10036-isolar-contrato-do-cliente/tasks.md"
+      ],
+      "evidenceIds": [],
+      "requiredMethod": "functional"
+    }
+  ]
+}

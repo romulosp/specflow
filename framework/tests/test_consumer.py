@@ -29,18 +29,19 @@ class ConsumerTests(unittest.TestCase):
         first = new_change(self.root, "Pedidos e estoque")
         folder = self.root / first["path"]
         spec = (folder / "spec.md").read_text(encoding="utf-8")
-        self.assertIn("Modelos de dominio", spec)
-        self.assertIn("Regras e invariantes", spec)
-        self.assertIn("Um unico dominio e valido", spec)
-        self.assertIn("demanda tecnica transversal", spec)
-        self.assertIn("PENDENTE", spec)
+        self.assertIn("Domínio e regras", spec)
+        self.assertIn("Requisitos e critérios", spec)
+        for name in ("proposal.md", "spec.md", "DESIGN.md", "tasks.md"):
+            text = (folder / name).read_text(encoding="utf-8")
+            self.assertNotRegex(text, r"SpecFlow|SPEC_APROVADA|RASCUNHO|cobertura mínima")
+        self.assertIn("Pedidos e estoque", (folder / "proposal.md").read_text(encoding="utf-8"))
         examples = (self.root / "docs/modelagem/EXEMPLOS.md").read_text(encoding="utf-8")
         for scenario in ("Pedidos e Estoque", "Um dominio", "Demanda tecnica", "GestorGeral", "CA-E01"):
             self.assertIn(scenario, examples)
         for ref in (".agents/skills/specflow-implementar/SKILL.md", ".github/prompts/specflow-implementar.prompt.md"):
             self.assertIn("modelos de dominio aprovados", (self.root / ref).read_text(encoding="utf-8"))
-        self.assertIn("Fronteiras por dominio", (folder / "DESIGN.md").read_text(encoding="utf-8"))
-        self.assertIn("componente -> teste", (folder / "tasks.md").read_text(encoding="utf-8"))
+        self.assertIn("Componentes e integrações", (folder / "DESIGN.md").read_text(encoding="utf-8"))
+        self.assertIn("Verificações dos critérios", (folder / "tasks.md").read_text(encoding="utf-8"))
         draft = json.loads((folder / "draft.json").read_text())
         self.assertEqual(set(draft["documentRefs"]), {"proposal", "spec", "design", "tasks", "validation", "memory"})
         self.assertEqual(result(self.root, first["changeId"])["observedState"], "RASCUNHO")

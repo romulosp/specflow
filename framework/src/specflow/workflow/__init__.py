@@ -3,6 +3,7 @@ from .. import validation
 from ..storage import (Fault, require, verify, identity, confined, read_json, fields,
                        version, text, strings)
 from ..contracts import STATES
+from ..policy import process_record
 import re
 
 
@@ -108,6 +109,13 @@ def assess(ctx, requested):
     verify(root, change["contractManifest"])
     level = STATES.index(requested)
     if level >= 1:
+        if "processPolicyRef" in change:
+            ref = change["processPolicyRef"]
+            require(any(ref == review_ref.removesuffix(".json") + "-process-policy.json"
+                        for review_ref in change["reviewRefs"]), "PROCESS_POLICY_SCOPE", 1)
+            marker = confined(root, ref)
+            require(marker.is_file(), "PROCESS_POLICY_MISSING", 1)
+            require(read_json(marker) == process_record(change), "PROCESS_POLICY_DIVERGED", 1)
         review(ctx, "spec")
         decision(ctx, "spec")
     if level >= 2:

@@ -1,0 +1,14 @@
+{
+  "changeId": "00001-pedidos-e-estoque",
+  "documentRefs": {
+    "design": "specs/changes/00001-pedidos-e-estoque/DESIGN.md",
+    "memory": "specs/changes/00001-pedidos-e-estoque/AGENTS-MEMORY.md",
+    "proposal": "specs/changes/00001-pedidos-e-estoque/proposal.md",
+    "spec": "specs/changes/00001-pedidos-e-estoque/spec.md",
+    "tasks": "specs/changes/00001-pedidos-e-estoque/tasks.md",
+    "validation": "specs/changes/00001-pedidos-e-estoque/validation.md"
+  },
+  "objective": "Pedidos e estoque",
+  "revision": "r1",
+  "schemaVersion": 1
+}
